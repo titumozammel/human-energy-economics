@@ -1210,7 +1210,7 @@ If the condition looks like a recurring restriction, apply the [HEL versus Enabl
 Within HEE, consequential decisions along the pathway from capability to sustainable results should be explicit and reviewable. Evaluate them using four distinct definitions:
 
 1. **Decision Enablement:** whether the necessary decision rights, information, authority, and access exist.
-2. **Decision Process Quality:** how the decision was reached.
+2. **Decision Process Quality:** how the decision was reached, including whether those who carry it out or bear its capacity cost were consulted or informed.
 3. **Decision Quality:** whether the choice was appropriate given what could reasonably be known.
 4. **Decision Outcome Quality:** what actually happened.
 
@@ -2466,7 +2466,7 @@ These proxies describe operating effects, not a person's energy. Do not use the 
 - *Support Enablement*: the managerial, technical, functional, learning, and problem-solving assistance available when barriers arise.
 - *Environmental Enablement*: the physical, digital, workflow, accessibility, concentration, and collaboration conditions around application.
 
-These areas help locate barriers to applying existing capability. They do not replace capability development when capability is genuinely missing. Decision Enablement ≠ Decision Process Quality: the first concerns whether the necessary decision rights, information, authority, and access exist; the second concerns how the decision was reached. Decision Quality concerns the choice itself in its context. A choice may appear sensible but arrive too late, or be fast but poorly supported.
+These areas help locate barriers to applying existing capability. They do not replace capability development when capability is genuinely missing. Decision Enablement ≠ Decision Process Quality: the first concerns whether the necessary decision rights, information, authority, and access exist; the second concerns how the decision was reached, including whether those who carry it out or bear its capacity cost were consulted or informed. Decision Quality concerns the choice itself in its context. A choice may appear sensible but arrive too late, or be fast but poorly supported.
 
 **5R safeguards that protect Retain.** *Protective Friction* is intentional resistance that prevents low-value work from entering the system in the first place. *No Externalized Fire* requires optimization to reduce system-wide burden rather than shift it downstream onto another team, function, or point in the process. Without these safeguards, removed work can quietly return, or a local improvement can create a new burden elsewhere.
 
