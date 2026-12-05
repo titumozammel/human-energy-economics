@@ -23,11 +23,13 @@ Human Energy Economics (HEE) is a practice-driven management approach that bring
 
 > **Status.** HEE comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. Try it in your context, and tell the author what you find.
 
+**First time here?** Read the [3-page Overview](https://ovinabo.com/HEE_Overview.pdf) first, or visit the [website](https://ovinabo.com/).
+
 **Start here:** **[Start here: 60 seconds](#start-here-60-seconds)** is the front door. Then use [Find your situation](#find-your-situation) if you know what you face, or the [Reader’s guide](#readers-guide) for your role. The other sections, such as [How to read the status of HEE](#how-to-read-the-status-of-hee), [Start with your context](#start-with-your-context-when-what-and-where), [Find by role](#find-by-role-h), the [Vocabulary sheet](#vocabulary-sheet-acronym-decoder-h), the [Contents](#contents), and the [LICENSE](#license), are reached from these.
 
 **An approach supported by checklists.** HEE is guided by principles and begins with context: what materially matters, which questions the context calls for, and what evidence would inform the decision. Similar situations can have different causes and consequences. An approach guides inquiry and the choice of response; a checklist helps avoid specified omissions, maintain consistency and record evidence. HEE uses checklists to support judgment. Completing them does not establish that the situation is understood or the response is appropriate. Adapt the inquiry while preserving applicable requirements and necessary safeguards. The Two Checks are separate judgments, each requiring evidence.
 
-**Purpose.** HEE is a practice-driven approach. It is meant to help readers make sound decisions about what matters to the people affected. It asks for evidence that fits the stakes, and it keeps the reasoning open to review. The aim is consistent, successful execution with sustainable growth. You are invited to bring your own questions, described by their Time, Object, and Location, and to judge for yourself whether HEE helps.
+**Purpose.** HEE is a practice-driven approach. It is meant to help readers make sound decisions about what matters to the people affected. It asks for evidence that fits the stakes, and it keeps the reasoning open to review. The aim is consistent, successful execution with Sustainable Growth. You are invited to bring your own questions, described by their Time, Object, and Location, and to judge for yourself whether HEE helps.
 
 ## Reader's guide
 
@@ -86,7 +88,7 @@ Ask the question beside the sentence that sounds like your week, and open the on
 
 | Your situation | Ask this first | First step this week | What you will explore | HEE framework |
 | --- | --- | --- | --- | --- |
-| **1.** "We hit the target, but the team is exhausted." | Was the capacity expenditure justified, and is the next cycle covered? | Review last month’s extra hours and their evidence. Record Justified, Partly justified, Not justified or Unknown. Separately compare next month’s legitimate demand with credible expected usable capacity. | Why a justified expenditure and a future-capacity shortfall are separate judgments | [Two Checks](https://github.com/titumozammel/human-energy-economics#justified-spending-or-future-shortfall-one-page-card-hp) |
+| **1.** "We met the target, but the team is exhausted." | Was the capacity spent justified, and is the next cycle covered? | Review last month’s extra hours and their evidence. Record Justified, Partly justified, Not justified or Unknown. Separately compare next month’s legitimate demand with credible expected usable capacity. | Why a justified expenditure and a future-capacity shortfall are separate judgments | [Two Checks](https://github.com/titumozammel/human-energy-economics#justified-spending-or-future-shortfall-one-page-card-hp) |
 | **2.** "Capable people are waiting for access, approval, or decisions." | Is capability missing, is its application blocked, or are both happening together? | Pick one stalled item. Write who is waiting, for what, and for how many days. Then ask whether the skill is missing or its use is blocked. | How to tell development needs from enablement barriers, and what to do when both occur | [Human Energy Enablement (HEEn)](https://github.com/titumozammel/human-energy-enablement#use-it-today) |
 | **3.** "The same reports, approvals, chasing, or rework keep returning." | What purpose does this work serve, and what keeps generating it? | Pick one that keeps returning. Write what it is for and who needs it. Then ask what keeps creating it. | Whether recurring demand should be kept, redesigned, or questioned | [Operational Silence Framework (OSF)](https://github.com/titumozammel/operational-silence-framework#use-it-today) |
 | **4.** "We fix the problem, and it returns." | Did the response change the condition that produces the problem? | Pick one problem that came back. Write what you changed. Then ask whether that changed the condition that produces the problem. | How to investigate recurrence and check whether a change holds | [Execution Excellence System (EES)](https://github.com/titumozammel/execution-excellence-system#use-it-today) |
@@ -215,7 +217,7 @@ Human Energy Economics (HEE) examines how organizations create, lose, recover, p
 HEE rests on two fundamental points:
 
 - **Value**: consequential outcomes for relevant stakeholders and the systems the organization depends on, across the six capitals (financial, manufactured, intellectual, human, social and relationship, natural). Value is not identical to activity, output, or profit. HEE does not value or trade off the capitals; valuation is deferred to established integrated-reporting and environmental-accounting standards, and its own operationalization of Value is provisional.
-- **Sustainable Growth**: the continuing creation and renewal of value across the six capitals without degrading the capacity required for future value creation. Profit alone cannot establish sustainable growth if other capitals or future capacity are being depleted. Its operationalization is likewise provisional.
+- **Sustainable Growth**: the continuing creation and renewal of value across the six capitals without degrading the capacity required for future value creation. Profit alone cannot establish Sustainable Growth if other capitals or future capacity are being depleted. Its operationalization is likewise provisional.
 
 Full definitions are in §4 and §4.1.
 
@@ -281,9 +283,9 @@ A team uses overtime for a necessary customer commitment. The owner has assessed
 
 ### Find by role
 
-Each job has its own usual questions. Start with the family below, then use the IDs to jump to the [question architecture](#question-architecture-which-question-should-i-use) below; the role-routing answer table gives a two-sentence answer shape for specific roles.
+Each job has its own common starting questions. Start with the family below, then use the IDs to jump to the [question architecture](#question-architecture-which-question-should-i-use) below; the role-routing answer table gives a two-sentence answer shape for specific roles.
 
-| Role family | Roles covered and usual question IDs | First stop |
+| Role family | Roles covered and common starting question IDs | First stop |
 | --- | --- | --- |
 | **Decision-makers** | Owner, executive, founder, including a small-firm owner without a finance function (A1–A4, B1, B3); board, audit committee, investor (A1, A4, D8); strategy, transformation, PMO (A2, D9) | [Owner brief](#the-owner-brief-decision-guide-h); [§6a coverage check](#6a-justified-capacity-expenditure-versus-future-capacity-shortfall); [Board report](#board-report-one-page-multi-capital-h) |
 | **Functional leads** | Finance (B3, B4, D3); HR or People (D2, C6); operations or line manager (B2, D4); IT or technology (D5); incentive owner or compensation designer (D6); risk, compliance, safety, quality (C5, D10); sales or commercial (D11); production, plant, or maintenance (D12); procurement or supply chain (D13) | [Role routing](#role-query-routing-and-two-sentence-answers-h); [first pass §7.1](#71-the-first-pass); [§12 necessity test](#12-human-energy-liberation) |
@@ -361,7 +363,7 @@ Capacity being spent is not, by itself, a drain or a shortfall. Use two separate
 | Base-case demand exceeds credible expected capacity, or a required capability or access condition is unavailable | Not covered |
 | You cannot tell | Unknown, with a decide-by date |
 
-**Two checks.**
+**Two Checks.**
 
 1. **Justified?** Was the capacity spent warranted, considering purpose, necessity, proportionality and alternatives? If the answer is “partly,” split the justified part from the excess before classifying.
 2. **Covered?** Does credible expected usable capacity meet next-cycle legitimate demand across plausible scenarios, with required capability and access? If the forecast depends on renewal, is that renewal feasible, timely, resourced and owned?
@@ -1494,7 +1496,7 @@ The “where to look first” route is a hypothesis to test, not a diagnosis; th
 
 ### Role answer cards
 
-One row per role. Read across: the usual question, the two-sentence answer, the first step, what to hand upward, and where to read more. The answer is a starting shape, not a case diagnosis; adapt it to the evidence and your decision rights.
+One row per role. Read across: the common starting question, the two-sentence answer, the first step, what to hand upward, and where to read more. The answer is a starting shape, not a case diagnosis; adapt it to the evidence and your decision rights.
 
 | Role | Usual question | Two-sentence answer | First step | Hand upward or across | Go to |
 | --- | --- | --- | --- | --- | --- |
@@ -1685,9 +1687,9 @@ HEE is intended to help practitioners investigate execution problems from contex
 
 **Question transformation**
 
-The left column gives one common phrasing for each focus, chosen to show contrast. It is not a description of how established methods actually begin. The right column directs attention toward contextual inquiry and diagnosis before intervention.
+The left column gives one common starting question for each focus, chosen to show contrast. It is not a description of how established methods actually begin. The right column directs attention toward contextual inquiry and diagnosis before intervention.
 
-| Problem-solving focus | One common starting question | HEE-oriented question |
+| Problem-solving focus | One common starting question | HEE adds a question that starts with your context |
 | --- | --- | --- |
 | Problem definition | What is the problem? | What is the actual nature of the problem in this context? |
 | Performance | How can we improve performance? | What limits performance? |
@@ -1701,6 +1703,25 @@ The left column gives one common phrasing for each focus, chosen to show contras
 | Intervention | Which best practice should we apply? | What must change to address the diagnosed condition in this context? |
 | Results | Did the solution work? | What changed, what value was created, and what does the evidence tell us? |
 | Learning | What should we do next time? | Should we adjust the intervention, revisit the diagnosis, or redefine the problem? |
+
+**In a KPI review**
+
+**KPIs look fine. Do EX and CX agree?** A KPI review may show sales, production and supply chain targets as met. The questions below sit beside them: are EX, CX, and capability and capacity in the room? EX and CX are evidence to examine alongside capacity; neither alone establishes the cause or shows Sustainable Growth. As above, the left column gives common starting questions chosen to show contrast, not a description of how established methods begin.
+
+| KPI review focus | One common starting question | HEE adds a question that starts with your context |
+| --- | --- | --- |
+| Improvement | How can we improve? What should we improve? *(for example, continuous improvement and development)* | What limits performance? |
+| Gap | What is the gap? | What keeps the gap open? |
+| Strengths and weaknesses | What are our strengths and weaknesses? *(SWOT)* | What capability do we have, and what capacity is left to apply it? |
+| Missed target | Who missed the target? | Was the capacity spent justified? Is the next cycle covered? |
+| Incentive | Who earns the incentive? | What do EX and CX show alongside the KPI? |
+| Resources | Do we need more people, time or budget? | Where is the capacity we already have going? |
+| Fixing | What do we fix next? | What keeps creating the fix? |
+| Direction | Is this the right next move? | Will it protect, renew or consume next cycle’s capacity? |
+| Strategy and plan | What is our strategy? What is the plan? | What should we investigate before we decide? |
+| Next target | What should next period’s target be? | Will meeting it protect, renew or consume next cycle’s capacity? |
+
+Read it as slides: [KPIs look fine. Do EX and CX agree? (3 pages, PDF)](https://ovinabo.com/HEE_Rethink_Execution.pdf) · [In the KPI review, what do we ask? What does HEE add? (4 pages, PDF)](https://ovinabo.com/HEE_KPI_Review.pdf)
 
 **The HEE diagnostic habit:** *What limits? What prevents? What stops?* These questions are prompts for inquiry, not assumed diagnoses. A condition may limit performance, prevent a specific action, or stop progress; evidence must establish which description fits the case.
 
@@ -1753,7 +1774,7 @@ HEE is a lens, not a law. Use it to ask better questions, examine evidence, and 
 - that Human Energy alone determines performance, that it is universally the single most important constraint, or that every problem is an energy problem;
 - that all activity is waste, that all demand should be removed, that every constraint is artificial, or that every reduction in activity improves performance;
 - that every capability problem can be solved through enablement, or that capability development is unimportant (it remains essential when a capability gap is genuine);
-- that automation automatically simplifies work, that capacity release automatically creates value, or that growth automatically means sustainable growth;
+- that automation automatically simplifies work, that capacity release automatically creates value, or that growth automatically means Sustainable Growth;
 - that its model is a validated or statistically predictive model, or that the practice cases prove universal causality;
 - that financial profit alone is evidence of Sustainable Growth;
 - that it replaces Lean, Six Sigma, the resource-based view, dynamic capabilities, systems thinking, or the Theory of Constraints. It asks a different question: what happens to the capacity needed for the next cycle.
@@ -2477,7 +2498,7 @@ Loss is the state; Leakage is the process that produces or sustains it; Liberati
 
 These response links are hypotheses for routing inquiry, not automatic prescriptions. Confirm the operating condition and preserve legitimate controls before intervening.
 
-**Core HEL proposition.** Reducing unnecessary Human Energy constraints creates the possibility for greater usable Human Energy, progress, value creation, and sustainable growth. This is a management proposition, not a universal causal law.
+**Core HEL proposition.** Reducing unnecessary Human Energy constraints creates the possibility for greater usable Human Energy, progress, value creation, and Sustainable Growth. This is a management proposition, not a universal causal law.
 
 **HEL concepts**
 
