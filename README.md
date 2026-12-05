@@ -1706,7 +1706,7 @@ The left column gives one common starting question for each focus, chosen to sho
 
 **In a KPI review**
 
-**KPIs look fine. Do EX and CX agree?** A KPI review may show sales, production and supply chain targets as met. The questions below sit beside them: are EX, CX, and capability and capacity in the room? EX and CX are evidence to examine alongside capacity; neither alone establishes the cause or shows Sustainable Growth. As above, the left column gives common starting questions chosen to show contrast, not a description of how established methods begin.
+**KPIs look fine. Do EX and CX agree?** A KPI review may show sales, production and supply chain targets as met. The questions below sit beside them: are EX, CX, and capability and capacity part of the review discussion? EX and CX are evidence to examine alongside capacity; neither alone establishes the cause or shows Sustainable Growth. As above, the left column gives common starting questions chosen to show contrast, not a description of how established methods begin.
 
 | KPI review focus | One common starting question | HEE adds a question that starts with your context |
 | --- | --- | --- |
