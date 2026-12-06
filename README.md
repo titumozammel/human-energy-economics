@@ -21,11 +21,11 @@ Human Energy Economics (HEE) is a practice-driven management approach that bring
 
 **In 60 seconds.** HEE gives you two separate checks for decisions affecting capacity. **Justified?** Was the capacity spent warranted, considering purpose, necessity, proportionality and alternatives? **Covered?** Can credible expected usable capacity meet legitimate next-cycle demand? → [Justified spending or future shortfall](#justified-spending-or-future-shortfall-one-page-card-hp)
 
-> **Status.** HEE comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. Try it in your context, and tell the author what you find.
+> **Status.** HEE comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. You are welcome to examine whether it fits your context, and to tell the author what you find.
 
-**First time here?** Read the [3-page Overview](https://ovinabo.com/HEE_Overview.pdf) first, or visit the [website](https://ovinabo.com/).
+**First time here?** The [3-page Overview](https://ovinabo.com/HEE_Overview.pdf) offers a shorter introduction, or the [website](https://ovinabo.com/) is another place to begin.
 
-**Start here:** **[Start here: 60 seconds](#start-here-60-seconds)** is the front door. Then use [Find your situation](#find-your-situation) if you know what you face, or the [Reader’s guide](#readers-guide) for your role. The other sections, such as [How to read the status of HEE](#how-to-read-the-status-of-hee), [Start with your context](#start-with-your-context-when-what-and-where), [Find by role](#find-by-role-h), the [Vocabulary sheet](#vocabulary-sheet-acronym-decoder-h), the [Contents](#contents), and the [LICENSE](#license), are reached from these.
+**A possible starting point:** **[Start here: 60 seconds](#start-here-60-seconds)** is the front door. Other possible entry points include [Find your situation](#find-your-situation) if you know what you face, or the [Reader’s guide](#readers-guide) for your role. The other sections, such as [How to read the status of HEE](#how-to-read-the-status-of-hee), [Start with your context](#start-with-your-context-when-what-and-where), [Find by role](#find-by-role-h), the [Vocabulary sheet](#vocabulary-sheet-acronym-decoder-h), the [Contents](#contents), and the [LICENSE](#license), are reached from these.
 
 **An approach supported by checklists.** HEE is guided by principles and begins with context: what materially matters, which questions the context calls for, and what evidence would inform the decision. Similar situations can have different causes and consequences. An approach guides inquiry and the choice of response; a checklist helps avoid specified omissions, maintain consistency and record evidence. HEE uses checklists to support judgment. Completing them does not establish that the situation is understood or the response is appropriate. Adapt the inquiry while preserving applicable requirements and necessary safeguards. The Two Checks are separate judgments, each requiring evidence.
 
@@ -38,9 +38,9 @@ This is the long reference, so you are not expected to read it end to end. This 
 | Audience | What you can take away | Start here | First useful step | Suggested time |
 | --- | --- | --- | --- | --- |
 | **Board and audit committee** | A one-page board report and a coverage check on justified capacity spending | [Board report: one page, multi-capital](#board-report-one-page-multi-capital-h). Then skim: [Diagnosis and audit route](#diagnosis-and-audit-route-h) | Use the Quick review record on one recent decision | 15 min |
-| **CEO, C-suite, and owners** | An owner brief and a decision guide you can use in about 15 minutes | [Start here: 60 seconds](#start-here-60-seconds), [The owner brief: decision guide](#the-owner-brief-decision-guide-h). Then skim: [Where an owner's role matters most](#where-an-owners-role-matters-most-h) | Run the owner path on one decision you are about to make | 20 min |
+| **CEO, C-suite, and owners** | An owner brief and a decision guide you can use in about 15 minutes | [Start here: 60 seconds](#start-here-60-seconds), [The owner brief: decision guide](#the-owner-brief-decision-guide-h). Then skim: [Where an owner's role matters most](#where-an-owners-role-matters-most-h) | One decision about to be made, considered through the owner questions | 20 min |
 | **Operations managers and team leaders** | Role-based questions with two-sentence answers, and a one-page triage | [Find by role](#find-by-role-h), [Field Triage: one page](#field-triage-one-page-h). Then skim: [Role query routing and two-sentence answers](#role-query-routing-and-two-sentence-answers-h) | Find your role family, then use Field Triage on one problem | 25 min |
-| **Practitioners and consultants** | The Field Guide, the six practitioner moves, and the audit route | [Practitioner Field Guide](#practitioner-field-guide), [Which aid to use: Field Guide routing](#which-aid-to-use-field-guide-routing-h). Then skim: [The six practitioner moves](#the-six-practitioner-moves-h) | Follow the Field Guide routing for one live case | 45 min |
+| **Practitioners and consultants** | The Field Guide, the six practitioner moves, and the audit route | [Practitioner Field Guide](#practitioner-field-guide), [Which aid to use: Field Guide routing](#which-aid-to-use-field-guide-routing-h). Then skim: [The six practitioner moves](#the-six-practitioner-moves-h) | The Field Guide as a possible companion to one live case | 45 min |
 | **Academics** | What HEE claims and does not, the related ideas map, and how distinctiveness could be shown | [3. What HEE claims and what it does not](#3-what-hee-claims-and-what-it-does-not), [14. Related ideas and questions for comparison—to be checked](RESEARCH_NOTES.md#14-evidence-map-research-facing). Then skim: [17.3 How distinctiveness could be demonstrated](RESEARCH_NOTES.md#173-how-distinctiveness-could-be-demonstrated) | Read the claims and the related ideas map before the propositions | 40 min |
 | **Researchers** | Core propositions, a falsification summary, and a minimum falsifiable core | [Falsification summary: where to start](RESEARCH_NOTES.md#falsification-summary-where-to-start-p), [Minimum falsifiable core](RESEARCH_NOTES.md#minimum-falsifiable-core-p). Then skim: [15. Core propositions and how to test them (research-facing)](RESEARCH_NOTES.md#15-core-propositions-and-how-to-test-them-research-facing) | Pick a proposition, check its prerequisites (the P12 literature gate and study governance) and design, and name evidence that would support, narrow, or reject it | 45 min |
 | **Educators, students, and individual learners** | The Two Checks asked about study time, a project, or a class, in plain words | [Start here: 60 seconds](#start-here-60-seconds), [Two Checks for school and individual learning [Illustrative]](#two-checks-for-school-and-individual-learning-illustrative). Then skim: [New to HEE? Start here](#new-to-hee-start-here). You can skip the board, role-card, audit, and research sections unless you need them | Answer the two questions about your next week of study | 10 min |
@@ -48,9 +48,9 @@ This is the long reference, so you are not expected to read it end to end. This 
 
 *Times are suggestions, not measurements. The first useful step is a suggestion; the decision stays yours.*
 
-**First step for every role:** write one line each for your Time, Object, and Location ([Start with your context](#start-with-your-context-when-what-and-where)), then use the role row that fits.
+**A possible starting point for any role:** a brief line each for Time, Object and Location ([Start with your context](#start-with-your-context-when-what-and-where)), then the role row that fits.
 
-**Only five minutes?** Read [Start here: 60 seconds](#start-here-60-seconds), then use [Find your situation](#find-your-situation).
+**For a brief visit,** [Start here: 60 seconds](#start-here-60-seconds) and then [Find your situation](#find-your-situation) offer a possible starting point.
 
 **You can defer on a first reading:** the reference tables and the Research notes, unless you are an academic or researcher. Read the evidence-status summary before applying the guidance.
 
@@ -70,9 +70,9 @@ This is the long reference, so you are not expected to read it end to end. This 
 
 In the author’s practice, context guides the focus and shapes the questions. Evidence can support the diagnosis (**Diagnose**), reduce decision-relevant uncertainty before a decision (**Establish**), or check practice against a standard (**Verify**). What the evidence shows informs the action. The [Decision Point](#the-decision-point-hp) supports review before commitment and after outcomes emerge. Write one line each for Time, Object, and Location, and compare them with those of any case you read before applying its lessons. HEE applies where the Object affects capacity, demand, application, or execution. This frame is a guide, not a required sequence, and others have not yet tested it. That context shapes the question remains a design assertion. It is not tested in this edition: P12 is indefinitely deferred until a literature synthesis has an owner, resources, and a review date. The [3C Strategic Approach](https://github.com/titumozammel/3c-strategic-approach) is used inside this frame: its three contexts (Source, Dependency, Constraint) are lenses for looking at a condition, and they are distinct from the frame.
 
-![Roadmap. Start with your objective: what result matters? Then ask what needs attention: a shortfall, a risk, or a new commitment. Examine the context. The context informs four inquiry areas examined in parallel: Capability, can we do it; Capacity, do we have enough usable capacity; Enablement, can capability be applied; Connection, can capabilities work together. All four feed Gather evidence. Then choose a response: change, retain, investigate or pause. Review whether the result was achieved and the next cycle is covered. Learn and reassess, returning to the context.](hee-roadmap.png)
+![Roadmap. The objective: what result matters? Then what needs attention: a shortfall, a risk, or a new commitment. Context: when, what and where. The context informs four inquiry areas considered in parallel: Capability, can we do it; Capacity, is there enough usable capacity; Enablement, can capability be applied; Connection, can capabilities work together. All four feed Evidence: what does the evidence show. Possible responses: change, retain, investigate or pause. Review: was the result achieved and is the next cycle covered. Learning and reassessment return to the context.](hee-roadmap.png)
 
-*A starting map for inquiry. Context informs every part; evidence may lead you back to an earlier question. Apply the Two Checks when choosing a response and at review. The four areas provide a first look; the [broader six-condition examination](#six-conditions-of-execution) also includes Demand and Decision Process Quality.*
+*A starting map for inquiry. Context informs every part; evidence may lead you back to an earlier question. The Two Checks offer questions to consider when choosing a response and reviewing what happened. The four areas provide a first look; the [broader six-condition examination](#six-conditions-of-execution) also includes Demand and Decision Process Quality.*
 
 *The Core’s [six practitioner moves](#the-six-practitioner-moves-h) provide the full process.*
 
@@ -82,26 +82,26 @@ In the author’s practice, context guides the focus and shapes the questions. E
 
 ## Find your situation
 
-**Start with your work.** You do not need to learn HEE’s terms first. Bring one situation, read a relevant example, and use the questions that help you decide what to do next. HEE puts lessons from practice in order. Use it together with the methods you already use. Read more only when your situation needs it.
+**Your own work is a possible starting point.** Familiarity with HEE’s terms is not necessary for an initial reading. A situation from your work and a relevant example may offer a useful question to consider alongside the methods you already use. Further detail is available whenever your inquiry calls for it.
 
-Ask the question beside the sentence that sounds like your week, and open the one tool it points to.
+Each situation is paired with a question and a framework for possible further exploration.
 
-| Your situation | Ask this first | First step this week | What you will explore | HEE framework |
+| Your situation | A first question | A possible first step | What you will explore | HEE framework |
 | --- | --- | --- | --- | --- |
-| **1.** "We met the target, but the team is exhausted." | Was the capacity spent justified, and is the next cycle covered? | Review last month’s extra hours and their evidence. Record Justified, Partly justified, Not justified or Unknown. Separately compare next month’s legitimate demand with credible expected usable capacity. | Why a justified expenditure and a future-capacity shortfall are separate judgments | [Two Checks](https://github.com/titumozammel/human-energy-economics#justified-spending-or-future-shortfall-one-page-card-hp) |
-| **2.** "Capable people are waiting for access, approval, or decisions." | Is capability missing, is its application blocked, or are both happening together? | Pick one stalled item. Write who is waiting, for what, and for how many days. Then ask whether the skill is missing or its use is blocked. | How to tell development needs from enablement barriers, and what to do when both occur | [Human Energy Enablement (HEEn)](https://github.com/titumozammel/human-energy-enablement#use-it-today) |
-| **3.** "The same reports, approvals, chasing, or rework keep returning." | What purpose does this work serve, and what keeps generating it? | Pick one that keeps returning. Write what it is for and who needs it. Then ask what keeps creating it. | Whether recurring demand should be kept, redesigned, or questioned | [Operational Silence Framework (OSF)](https://github.com/titumozammel/operational-silence-framework#use-it-today) |
-| **4.** "We fix the problem, and it returns." | Did the response change the condition that produces the problem? | Pick one problem that came back. Write what you changed. Then ask whether that changed the condition that produces the problem. | How to investigate recurrence and check whether a change holds | [Execution Excellence System (EES)](https://github.com/titumozammel/execution-excellence-system#use-it-today) |
-| **5.** "Several things seem wrong. We do not know where to begin." | What creates the problem, what does action depend on, and what limits action? | Write the problem in one sentence. Then write what creates it, what action depends on, and what limits action. One line each. | How to frame an inquiry before choosing an intervention | [3C Strategic Approach](https://github.com/titumozammel/3c-strategic-approach#use-it-today) |
-| **6.** "We want to simplify something, but it may serve an important purpose." | What would changing it protect, improve, or put at risk? | Pick one thing to simplify. Write what it protects, what it improves, and what it could put at risk. Then choose the smallest safe step. | How to weigh keeping, reducing, replacing, redesigning, or removing it | [5R Cascade Framework](https://github.com/titumozammel/5r-cascade-framework#use-it-today) (Remove · Reduce · Replace · Re-engineer · Retain) |
+| **1.** "We met the target, but the team is exhausted." | Was the capacity spent justified, and is the next cycle covered? | Last month: what evidence shows whether the extra hours were justified? Next month: how does legitimate demand compare with credible usable capacity? | Why a justified expenditure and a future-capacity shortfall are separate judgments | [Two Checks](https://github.com/titumozammel/human-energy-economics#justified-spending-or-future-shortfall-one-page-card-hp) |
+| **2.** "Capable people are waiting for access, approval, or decisions." | Is capability missing, is its application blocked, or are both happening together? | One stalled item: who is waiting, for what, and for how many days? Is the skill missing, or its use blocked? | How to tell development needs from enablement barriers, and what to do when both occur | [Human Energy Enablement (HEEn)](https://github.com/titumozammel/human-energy-enablement#use-it-today) |
+| **3.** "The same reports, approvals, chasing, or rework keep returning." | What purpose does this work serve, and what keeps generating it? | One recurring item: what is it for, who needs it, and what keeps creating it? | Whether recurring demand should be kept, redesigned, or questioned | [Operational Silence Framework (OSF)](https://github.com/titumozammel/operational-silence-framework#use-it-today) |
+| **4.** "We fix the problem, and it returns." | Did the response change the condition that produces the problem? | One problem that came back: what was changed, and did it change the condition that produces the problem? | How to investigate recurrence and check whether a change holds | [Execution Excellence System (EES)](https://github.com/titumozammel/execution-excellence-system#use-it-today) |
+| **5.** "Several things seem wrong. We do not know where to begin." | What creates the problem, what does action depend on, and what limits action? | One sentence about the problem: what creates it, what does action depend on, and what limits action? | How to frame an inquiry before choosing an intervention | [3C Strategic Approach](https://github.com/titumozammel/3c-strategic-approach#use-it-today) |
+| **6.** "We want to simplify something, but it may serve an important purpose." | What would changing it protect, improve, or put at risk? | One thing to simplify: what does it protect, improve, or put at risk? What is the smallest safe step? | How to weigh keeping, reducing, replacing, redesigning, or removing it | [5R Cascade Framework](https://github.com/titumozammel/5r-cascade-framework#use-it-today) (Remove · Reduce · Replace · Re-engineer · Retain) |
 
 *This table is a summary. No table can list every situation, so these six are common starting points for inquiry, not diagnoses. Your situation may fit more than one row, or none exactly; if none fits, see “If no row fits” in the question map below.*
 
 **Feeling worn down at work?** Start by examining work demands and conditions. See [Three rules that do not bend](https://github.com/titumozammel/human-energy-economics#three-rules-that-do-not-bend-h).
 
-Each of the five companion repositories (HEEn, OSF, EES, 3C, and 5R) opens with a short **Use it today** section: when to use it, three questions, and a worked example explained step by step. Two Checks is a section of the Core README. The examples are marked **[Illustrative]**: they are invented to show the thinking, not reported results. Prefer to start from a question instead of a situation? See [Question architecture](#question-architecture-which-question-should-i-use) or [Find by role](#find-by-role-h).
+Each of the five companion repositories (HEEn, OSF, EES, 3C, and 5R) opens with a short **“A situation to consider”** section: where it may fit, questions to consider, and a worked example explained step by step. Two Checks is a section of the Core README. The examples are marked **[Illustrative]**: they are invented to show the thinking, not reported results. Prefer to start from a question instead of a situation? See [Question architecture](#question-architecture-which-question-should-i-use) or [Find by role](#find-by-role-h).
 
-**What you will find is a better question about your own situation. The decision stays yours.**
+**The examples offer questions you may wish to consider in your own situation. The decision stays yours.**
 
 *One situation → a relevant example → a useful question → a next step your evidence supports.*
 
@@ -141,11 +141,11 @@ HEE comes from the author’s life journey (see the author’s note at the end).
 
 ### How HEE helps you work through an execution problem
 
-1. **Start with the problem, not the solution.** Name one gap between what should happen and what does.
-2. **Ask the Two Checks.** *Justified?* Was the capacity spent warranted, considering purpose, necessity, proportionality and alternatives? *Covered?* Can credible expected usable capacity meet legitimate next-cycle demand?
-3. **Examine what is limiting.** It may be drain (consumption without sufficient contribution or legitimate future value; consumption is not automatically drain), missing capability, blocked application, or several together. Look at the evidence for each before settling on one (see the [Vocabulary sheet](https://github.com/titumozammel/human-energy-economics#vocabulary-sheet-acronym-decoder-h)).
-4. **Choose a response the evidence supports.** Depending on what you find, that may be to protect or recover capacity, to develop, connect, or enable it, or to remove, reduce, replace, re-engineer, or retain recurring demand.
-5. **Check what held.** Look again next cycle.
+1. **The concern:** what is happening, and what matters?
+2. **The Two Checks.** *Justified?* Was the capacity spent warranted, considering purpose, necessity, proportionality and alternatives? *Covered?* Can credible expected usable capacity meet legitimate next-cycle demand?
+3. **The evidence: what is limiting?** It may be drain (consumption without sufficient contribution or legitimate future value; consumption is not automatically drain), missing capability, blocked application, or several together. The evidence for each can be examined before settling on one (see the [Vocabulary sheet](https://github.com/titumozammel/human-energy-economics#vocabulary-sheet-acronym-decoder-h)).
+4. **Possible responses: what does the evidence support?** Depending on what you find, that may be to protect or recover capacity, to develop, connect, or enable it, or to remove, reduce, replace, re-engineer, or retain recurring demand.
+5. **Review:** what held, what changed, and what is apparent next cycle?
 
 *These five steps provide a brief overview; the Core README explains the [six practitioner moves](#the-six-practitioner-moves-h) in full.*
 
@@ -352,7 +352,7 @@ Stage 2 uses the [three investigation branches](#investigate-three-branches-h): 
 
 Capacity being spent is not, by itself, a drain or a shortfall. Use two separate checks, then a coverage state. The full method and the testable claim (P14) are in §6a.
 
-**Do not collapse the two judgments.** *Justification* asks whether the expenditure is purposeful and proportionate. *Coverage* asks whether expected usable capacity can meet next-cycle legitimate demand. A justified expenditure can still leave a future-capacity shortfall; unjustified expenditure does not, by itself, prove a shortfall. Keep both judgments visible in the owner brief, dashboard, quick review record, and case record. Where the evidence is weak, use Unknown rather than infer the answer from overtime, spending, or a stated intention to recover.
+**Justification and coverage remain separate judgments.** *Justification* asks whether the expenditure is purposeful and proportionate. *Coverage* asks whether expected usable capacity can meet next-cycle legitimate demand. A justified expenditure can still leave a future-capacity shortfall; unjustified expenditure does not, by itself, prove a shortfall. Keep both judgments visible in the owner brief, dashboard, quick review record, and case record. Where the evidence is weak, use Unknown rather than infer the answer from overtime, spending, or a stated intention to recover.
 
 **Two questions when time is short.** What usable capacity will actually be available against next-cycle legitimate demand? What renewal is scheduled, who owns it, and what evidence makes it credible?
 
@@ -483,7 +483,7 @@ Every HEE question has one job. Find yours, read the function, and follow the **
 
 > **START HERE BY ROLE** — Owners: rows A and B. Practitioners and managers: rows C and D. Researchers: row E. Anyone checking whether HEE applies: row F. The first letter of each ID is its family.
 
-| ID | Question | Primary function | Asked by | Answered in | Decision it unlocks |
+| ID | Question | Primary function | Asked by | Answered in | Decision it may inform |
 | --- | --- | --- | --- | --- | --- |
 | **A** | **Management questions** | | | | |
 | **A1** | Is today’s result being paid for with tomorrow’s capacity? | Management accountability: examine current results and future capacity together | Owner / executive | [The owner brief](#the-owner-brief-decision-guide-h); [§6a](#6a-justified-capacity-expenditure-versus-future-capacity-shortfall); [§16.4](#164-measurement-and-capacity-conversion-companions) | Whether to investigate, pause, protect, or fund a response |
@@ -1204,7 +1204,7 @@ If the condition looks like a recurring restriction, apply the [HEL versus Enabl
 
 #### The Decision Point
 
-> **In short.** The Decision Point separates four things that are often blurred: whether the decision was **enabled** (rights, information, authority, access), how it was **reached** (process), whether the **choice** was appropriate given what could reasonably be known, and what **happened** (outcome). Judge them separately: a favorable outcome does not prove a sound choice. **Next step:** before the outcome is known, write down the decision, the alternatives, the evidence, and the criteria, so the review can judge the process and the choice fairly.
+> **In short.** The Decision Point separates four things that are often blurred: whether the decision was **enabled** (rights, information, authority, access), how it was **reached** (process), whether the **choice** was appropriate given what could reasonably be known, and what **happened** (outcome). Judge them separately: a favorable outcome does not prove a sound choice. **A brief note:** before the outcome is known, the decision, the alternatives, the evidence, and the criteria can be written down, so the review can judge the process and the choice fairly.
 
 
 Within HEE, consequential decisions along the pathway from capability to sustainable results should be explicit and reviewable. Evaluate them using four distinct definitions:
@@ -1340,7 +1340,7 @@ Note: “constraint” here means the 3C Constraint (anything limiting action); 
 
 **Route first, then test legitimacy.** If a barrier blocks a particular task, role, or application, diagnose and use Enable first. If the same avoidable restriction recurs across teams, workflows, or decisions, investigate HEL as a systemic pattern. Do not label a restriction artificial until its purpose and safeguards have been checked.
 
-Then use this three-question field screen before the full necessity test: (1) Can you name the purpose the restriction serves? (2) Is that purpose still valid? (3) Is there a less costly way to achieve it while preserving the required safeguard? If the answers are clear, classify provisionally; if any answer is unclear, investigate further and use the full necessity test in §12. A valid, proportionate restriction is a legitimate constraint to work within (Enable). A recurring restriction without a verifiable purpose may indicate a systemic pattern (HEL). Verify the facts before classifying or removing any restriction.
+Other possible entry points include this three-question field screen before the full necessity test: (1) Can you name the purpose the restriction serves? (2) Is that purpose still valid? (3) Is there a less costly way to achieve it while preserving the required safeguard? If the answers are clear, classify provisionally; if any answer is unclear, investigate further and use the full necessity test in §12. A valid, proportionate restriction is a legitimate constraint to work within (Enable). A recurring restriction without a verifiable purpose may indicate a systemic pattern (HEL). Verify the facts before classifying or removing any restriction.
 
 <a id="two-additional-field-examples-h"></a>
 
@@ -1721,7 +1721,7 @@ The left column gives one common starting question for each focus, chosen to sho
 | Strategy and plan | What is our strategy? What is the plan? | What should we investigate before we decide? |
 | Next target | What should next period’s target be? | Will meeting it protect, renew or consume next cycle’s capacity? |
 
-Read it as slides: [KPIs look fine. Do EX and CX agree? (3 pages, PDF)](https://ovinabo.com/HEE_Rethink_Execution.pdf) · [In the KPI review, what do we ask? What does HEE add? (4 pages, PDF)](https://ovinabo.com/HEE_KPI_Review.pdf)
+Also available as slides: [KPIs look fine. Do EX and CX agree? (3 pages, PDF)](https://ovinabo.com/HEE_Rethink_Execution.pdf) · [In the KPI review, what do we ask? What does HEE add? (4 pages, PDF)](https://ovinabo.com/HEE_KPI_Review.pdf)
 
 **The HEE diagnostic habit:** *What limits? What prevents? What stops?* These questions are prompts for inquiry, not assumed diagnoses. A condition may limit performance, prevent a specific action, or stop progress; evidence must establish which description fits the case.
 
@@ -2470,7 +2470,7 @@ These areas help locate barriers to applying existing capability. They do not re
 
 **5R safeguards that protect Retain.** *Protective Friction* is intentional resistance that prevents low-value work from entering the system in the first place. *No Externalized Fire* requires optimization to reduce system-wide burden rather than shift it downstream onto another team, function, or point in the process. Without these safeguards, removed work can quietly return, or a local improvement can create a new burden elsewhere.
 
-**OSF principles.** Question before optimizing; remove before reducing; simplify before automating; protect released capacity; measure what happened to capacity, not only to activity. The guiding line is "Stop Managing Chaos. Start Engineering Silence." Operational Silence does not mean no communication, meetings, or work, and the 5R Cascade is not an instruction to remove necessary work or safeguards.
+**OSF principles.** Question before optimizing; remove before reducing; simplify before automating; protect released capacity; measure what happened to capacity, not only to activity. The guiding question is "What keeps creating the need for recurring work?" Operational Silence does not mean no communication, meetings, or work, and the 5R Cascade is not an instruction to remove necessary work or safeguards.
 
 **Technology and AI** can reduce demand, add capability, improve connection, create new demand, increase complexity, or speed up inefficient processes. Automation is not simplification: automating unnecessary complexity makes it faster, not better. Employee and customer experience are signals of organizational conditions, not single explanations of performance. A useful review question is: **What capacity or capability does this technology release, add, consume, or constrain—and what happens to that capacity after implementation?** Treat the answer as a hypothesis to test against operating evidence, not as an assumed benefit.
 
@@ -2780,7 +2780,7 @@ These are guiding principles and metaphors. The testable content appears in the 
 
 - **Extraction depletes. Cultivation compounds.** The compounding principle contrasts growth with compounding capacity (Value ↑ → Capacity ↑ → Execution ↑ → Value ↑) and growth with compounding drain (Demand ↑ → Complexity ↑ → Noise ↑ → Energy Loss ↑ → Execution ↓ → Value Leakage ↑). The testable content appears in propositions 6 and 9.
 - **Value sustains today. Sustainable Growth builds tomorrow** through continuing value across the six capitals.
-- **Stop Managing Chaos. Start Engineering Silence.** OSF's guiding principle. Operational Silence does not mean no communication, meetings, or work.
+- **What keeps creating the need for recurring work?** OSF's guiding question. Operational Silence does not mean no communication, meetings, or work.
 - **The practice:** See the drain. Protect the capacity. Enable the capability. Apply it. Renew what the next cycle will need.
 
 ## Part VII — Reference
@@ -3027,7 +3027,7 @@ This glossary is a quick-reading aid; §4 and §5 are the reference. Each entry 
 
 ## About the author
 
-Md. Mozammel Hoque is an independent management researcher and the originator of Human Energy Economics (HEE), a practice-driven management approach to execution and the capacity needed for tomorrow. It helps diagnose why organizations with capable people and sound strategies still struggle to execute, and identify what needs to change in a given context. HEE emerged from his practical experience across Russia, Nigeria, and Bangladesh. He presents it as an approach open to critical examination and empirical testing.
+Md. Mozammel Hoque is an independent management researcher and the originator of Human Energy Economics (HEE), a practice-driven management approach to execution and the capacity needed for tomorrow. It offers questions for examining why organizations with capable people and sound strategies may still struggle to execute, and what changes might fit a particular context. HEE emerged from his practical experience across Russia, Nigeria, and Bangladesh. He presents it as an approach open to critical examination and empirical testing.
 
 **Explore the work:** [HEE Profile](https://github.com/titumozammel) · [Website](https://ovinabo.com/) · [LinkedIn](https://www.linkedin.com/in/mozammel-hee)
 
