@@ -42,7 +42,7 @@ This is the long reference, so you are not expected to read it end to end. This 
 | **Operations managers and team leaders** | Role-based questions with two-sentence answers, and a one-page triage | [Find by role](#find-by-role-h), [Field Triage: one page](#field-triage-one-page-h). Then skim: [Role query routing and two-sentence answers](#role-query-routing-and-two-sentence-answers-h) | Find your role family, then use Field Triage on one problem | 25 min |
 | **Practitioners and consultants** | The Field Guide, the six practitioner moves, and the audit route | [Practitioner Field Guide](#practitioner-field-guide), [Which aid to use: Field Guide routing](#which-aid-to-use-field-guide-routing-h). Then skim: [The six practitioner moves](#the-six-practitioner-moves-h) | The Field Guide as a possible companion to one live case | 45 min |
 | **Academics** | What HEE claims and does not, the related ideas map, and how distinctiveness could be shown | [3. What HEE claims and what it does not](#3-what-hee-claims-and-what-it-does-not), [14. Related ideas and questions for comparison—to be checked](RESEARCH_NOTES.md#14-evidence-map-research-facing). Then skim: [17.3 How distinctiveness could be demonstrated](RESEARCH_NOTES.md#173-how-distinctiveness-could-be-demonstrated) | Read the claims and the related ideas map before the propositions | 40 min |
-| **Researchers** | Core propositions, a falsification summary, and a minimum falsifiable core | [Falsification summary: where to start](RESEARCH_NOTES.md#falsification-summary-where-to-start-p), [Minimum falsifiable core](RESEARCH_NOTES.md#minimum-falsifiable-core-p). Then skim: [15. Core propositions and how to test them (research-facing)](RESEARCH_NOTES.md#15-core-propositions-and-how-to-test-them-research-facing) | Pick a proposition, check its prerequisites (the P12 literature gate and study governance) and design, and name evidence that would support, narrow, or reject it | 45 min |
+| **Researchers** | Core propositions, a falsification summary, and a minimum falsifiable core | [How to examine or test HEE's claims](RESEARCH_NOTES.md#falsification-summary-where-to-start-p), [Minimum falsifiable core](RESEARCH_NOTES.md#minimum-falsifiable-core-p). Then skim: [15. Core propositions and how to test them (research-facing)](RESEARCH_NOTES.md#15-core-propositions-and-how-to-test-them-research-facing) | Pick a proposition, check its prerequisites (the P12 literature gate and study governance) and design, and name evidence that would support, narrow, or reject it | 45 min |
 | **Educators, students, and individual learners** | The Two Checks asked about study time, a project, or a class, in plain words | [Start here: 60 seconds](#start-here-60-seconds), [Two Checks for school and individual learning [Illustrative]](#two-checks-for-school-and-individual-learning-illustrative). Then skim: [New to HEE? Start here](#new-to-hee-start-here). You can skip the board, role-card, audit, and research sections unless you need them | Answer the two questions about your next week of study | 10 min |
 | **New to HEE** | A 60-second orientation and the vocabulary sheet | [Start here: 60 seconds](#start-here-60-seconds), [New to HEE? Start here](#new-to-hee-start-here). Then skim: [HEE at a glance](#hee-at-a-glance) | Read the first two, then pick the row of Find your situation that sounds like your week | 10 min |
 
@@ -127,7 +127,16 @@ Three distinctions run through that inquiry. It asks what **limits or blocks** c
 
 HEE is intended to help owners make clearer, better-supported decisions and understand their consequences; give practitioners a route from an observed problem to a defensible intervention; give academics and researchers propositions to compare and test; and give reviewers an evidence trail they can re-perform.
 
-**Status of the contribution.** This is a proposed practical contribution, not a finding or a claim of theoretical novelty. Whether HEE improves decisions compared with a credible established approach, given the same evidence, time, and support, is for the proposed P10, P15, and routing usability tests. The fuller list is in [What HEE is intended to add](#what-hee-is-intended-to-addnot-yet-an-established-advantage).
+**Status of the contribution.** This is a practical contribution from the author’s practice, not a finding or a claim of theoretical novelty. Whether HEE improves decisions compared with a credible established approach, given the same evidence, time, and support, is for the proposed P10, P15, and routing usability tests. The fuller list is in [What HEE is intended to add](#what-hee-is-intended-to-addnot-yet-an-established-advantage).
+
+### Cost to outcome and cost to impact
+
+Outcomes and impacts can take time to become clear. Questions to consider include:
+
+- **Cost to outcome:** What results did the spending contribute to, and what evidence supports that connection?
+- **Cost to impact:** What wider or lasting changes did it contribute to, during the work or afterward?
+
+Alongside financial measures such as ROI, HEE offers two separate checks on capacity—the time, attention and energy available for the work: Was the capacity spent justified? Is the next cycle covered?
 
 ### Why HEE matters
 
@@ -135,7 +144,7 @@ Results show what an organization achieved. They do not show whether the capacit
 
 > **Is today’s result being paid for with tomorrow’s capacity?**
 
-This question organizes HEE’s practical contribution: the Two Checks, the investigation routes, and the companion frameworks are ways to answer it with evidence. It is a proposal for you to examine, not an established advantage, and whether it improves outcomes in your setting is for you, and for independent testing, to judge.
+This question organizes HEE’s practical contribution: the Two Checks, the investigation routes, and the companion frameworks are ways to answer it with evidence. It is a question for you to examine, not an established advantage, and whether it improves outcomes in your setting is for you, and for independent testing, to judge.
 
 HEE comes from the author’s life journey (see the author’s note at the end). One observation from that practice, author-reported and not independently verified: customer experience comes first, and sustained customer experience appeared to depend on the work conditions supporting employees. HEE gives that observation a form that others can examine and test, and treats it as a question to investigate in your setting, not a rule to assume.
 
@@ -244,7 +253,7 @@ On a first reading, follow the plain-language guidance; you can return to the ev
 | Telling a real future-capacity shortfall from ordinary, justified spending | The [one-page card](#justified-spending-or-future-shortfall-one-page-card-hp) and its quick path, then [§6a](#6a-justified-capacity-expenditure-versus-future-capacity-shortfall) | 10 min |
 | A practitioner diagnosing why capable people are not executing | [Field Triage](#field-triage-one-page-h), then [first pass §7.1](#71-the-first-pass) and the six moves in [§9](#9-application-path) | 20 min |
 | Running or reviewing a diagnosis or audit | The [Diagnosis and audit route](#diagnosis-and-audit-route-h), then the [Quick review record](#quick-review-record-h) | 10 min |
-| An academic or researcher, or you want to challenge HEE | [Falsification summary](RESEARCH_NOTES.md#falsification-summary-where-to-start-p) and the [minimum falsifiable core](RESEARCH_NOTES.md#minimum-falsifiable-core-p), then Part V | 15 min |
+| An academic or researcher, or you want to challenge HEE | [How to examine or test HEE's claims](RESEARCH_NOTES.md#falsification-summary-where-to-start-p) and the [minimum falsifiable core](RESEARCH_NOTES.md#minimum-falsifiable-core-p), then Part V | 15 min |
 
 For additional entry points, use [Find by role](#find-by-role-h), the [question architecture](#question-architecture-which-question-should-i-use), or the [contents](#contents). If no route fits, state the observable gap, baseline, period, and decision owner; begin with C1 or C7. An unanswered question is a gap in this reference, not a failure of the reader.
 
@@ -291,7 +300,7 @@ Each job has its own common starting questions. Start with the family below, the
 | **Functional leads** | Finance (B3, B4, D3); HR or People (D2, C6); operations or line manager (B2, D4); IT or technology (D5); incentive owner or compensation designer (D6); risk, compliance, safety, quality (C5, D10); sales or commercial (D11); production, plant, or maintenance (D12); procurement or supply chain (D13) | [Role routing](#role-query-routing-and-two-sentence-answers-h); [first pass §7.1](#71-the-first-pass); [§12 necessity test](#12-human-energy-liberation) |
 | **Practitioners** | Practitioner, consultant (C1–C10); line manager/team lead (B2, D4) | [Field Guide routing](#which-aid-to-use-field-guide-routing-h); [Field Triage](#field-triage-one-page-h); [six practitioner moves](#the-six-practitioner-moves-h) |
 | **Auditors and independent reviewers** | Internal audit, assurance, independent reviewer (C8, D14); audit committee (D8) | [Diagnosis and audit route](#diagnosis-and-audit-route-h); [Board report](#board-report-one-page-multi-capital-h) |
-| **Academics and researchers** | Theory development, construct boundaries, reliability, incremental value, decision-aid testing (E0–E10) | [Research notes](RESEARCH_NOTES.md); start with the [falsification summary](RESEARCH_NOTES.md#falsification-summary-where-to-start-p) |
+| **Academics and researchers** | Theory development, construct boundaries, reliability, incremental value, decision-aid testing (E0–E10) | [Research notes](RESEARCH_NOTES.md); start with [how to examine or test HEE's claims](RESEARCH_NOTES.md#falsification-summary-where-to-start-p) |
 | **Individuals** | Individual employee (D7) | [Three rules that do not bend](#three-rules-that-do-not-bend-h) |
 
 #### Additional routes and reader questions
@@ -317,7 +326,7 @@ Each job has its own common starting questions. Start with the family below, the
 | **Owner** | What decision should I make, and what evidence justifies it? | The [Decision Speed Card](#decision-speed-card-h), the [owner brief](#the-owner-brief-decision-guide-h), the [one-page card](#justified-spending-or-future-shortfall-one-page-card-hp), and the [Board report](#board-report-one-page-multi-capital-h) |
 | **Practitioner** | How do I move from an observed problem to a defensible diagnosis and a useful intervention? | [Field Triage](#field-triage-one-page-h), the [diagnosis and audit route](#diagnosis-and-audit-route-h), the six moves in [§9](#9-application-path), and the [role answer cards](#role-answer-cards-h) |
 | **Academic** | What is HEE’s theoretical contribution, and how is it distinguished from existing explanations? | [What HEE is intended to add](#what-hee-is-intended-to-addnot-yet-an-established-advantage), the [related ideas map](RESEARCH_NOTES.md#14-evidence-map-research-facing), and the [epistemic boundaries](#13-epistemic-boundaries-research-facing) |
-| **Researcher** | What study would genuinely support, narrow, or falsify HEE? | The [research front page](RESEARCH_NOTES.md#research-front-page-two-page-orientation-p), the [falsification summary](RESEARCH_NOTES.md#falsification-summary-where-to-start-p), the [minimum falsifiable core](RESEARCH_NOTES.md#minimum-falsifiable-core-p), and the [combined Stage 0 study](RESEARCH_NOTES.md#if-only-one-study-can-be-funded-combined-stage-0-study-p) |
+| **Researcher** | What study would genuinely support, narrow, or falsify HEE? | The [research front page](RESEARCH_NOTES.md#research-front-page-two-page-orientation-p), [how to examine or test HEE's claims](RESEARCH_NOTES.md#falsification-summary-where-to-start-p), the [minimum falsifiable core](RESEARCH_NOTES.md#minimum-falsifiable-core-p), and the [combined Stage 0 study](RESEARCH_NOTES.md#if-only-one-study-can-be-funded-combined-stage-0-study-p) |
 
 <a id="one-reader-journey-question--method--evidence--decision--renewal-h"></a>
 
@@ -477,7 +486,7 @@ This is a proposed pathway, not an established causal chain. Capability does not
 | A reward system seems to push the wrong behavior | D6 | [Role routing](#role-query-routing-and-two-sentence-answers-h) | Role routing with a two-sentence answer |
 | EX and CX disagree, or CX is good while capacity is falling | C9, B1 | The [EX and CX matrix](#employee-experience-customer-experience-and-sustainable-growth-p) | How employee and customer experience relate, and the limits of the evidence |
 | I must decide quickly | A3, A5 | The [Decision Speed Card](#decision-speed-card-h) | Decision tiers and proportionate evidence requirements |
-| I doubt HEE or want to test it | E1, E2, F1 | The [falsification summary](RESEARCH_NOTES.md#falsification-summary-where-to-start-p) | The tests that could support, narrow, or reject HEE |
+| I doubt HEE or want to test it | E1, E2, F1 | [How to examine or test HEE's claims](RESEARCH_NOTES.md#falsification-summary-where-to-start-p) | The tests that could support, narrow, or reject HEE |
 
 Every HEE question has one job. Find yours, read the function, and follow the **section link** in “Answered in.” The decision column says what the answer lets you do. The two canonical management questions govern the framework; the signature diagnostic question and the other prompts support specific stages. Variants do not create competing headline questions. Identifiers (A1, B1…) are used elsewhere in this document.
 
@@ -574,6 +583,7 @@ These are intended advantages over unstructured or single-cause responses, not d
 - [Find your situation](#find-your-situation)
 - [HEE at a glance](#hee-at-a-glance)
   - [2. What does HEE contribute?](#2-what-does-hee-contribute)
+  - [Cost to outcome and cost to impact](#cost-to-outcome-and-cost-to-impact)
   - [Why HEE matters](#why-hee-matters)
   - [How HEE helps you work through an execution problem](#how-hee-helps-you-work-through-an-execution-problem)
   - [Works alongside what you already use](#works-alongside-what-you-already-use)
@@ -1713,7 +1723,7 @@ The left column gives one common starting question for each focus, chosen to sho
 | Improvement | How can we improve? What should we improve? *(for example, continuous improvement and development)* | What limits performance? |
 | Gap | What is the gap? | What keeps the gap open? |
 | Strengths and weaknesses | What are our strengths and weaknesses? *(SWOT)* | What capability do we have, and what capacity is left to apply it? |
-| Missed target | Who missed the target? | Was the capacity spent justified? Is the next cycle covered? |
+| Missed target | What may have contributed to the missed target? | Was the capacity spent justified? Is the next cycle covered? |
 | Incentive | Who earns the incentive? | What do EX and CX show alongside the KPI? |
 | Resources | Do we need more people, time or budget? | Where is the capacity we already have going? |
 | Fixing | What do we fix next? | What keeps creating the fix? |
@@ -2643,7 +2653,7 @@ HEE is practice-driven and is meant to be used first. If you want to examine or 
 
 | What you want | Where it is |
 | --- | --- |
-| What would falsify or narrow HEE | [Falsification summary](RESEARCH_NOTES.md#falsification-summary-where-to-start-p); [Minimum falsifiable core](RESEARCH_NOTES.md#minimum-falsifiable-core-p) |
+| What would falsify or narrow HEE | [How to examine or test HEE's claims](RESEARCH_NOTES.md#falsification-summary-where-to-start-p); [Minimum falsifiable core](RESEARCH_NOTES.md#minimum-falsifiable-core-p) |
 | Propositions P1–P16 and how to test them | [§15](RESEARCH_NOTES.md#15-core-propositions-and-how-to-test-them-research-facing) |
 | Related ideas and questions for comparison | [§14](RESEARCH_NOTES.md#14-evidence-map-research-facing) |
 | Measurement options | [§16](RESEARCH_NOTES.md#16-measurement-options-and-validation-research-facing) |
