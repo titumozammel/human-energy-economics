@@ -1699,6 +1699,14 @@ HEE is intended to help practitioners investigate execution problems from contex
 
 The same work can raise different questions, depending on what each person needs to understand. Context can guide the focus: same work, different questions from different perspectives.
 
+In one KPI review, three people may start with different questions:
+
+- Someone reviewing past effort may ask: Was the capacity spent justified?
+- Someone dealing with recurring problems may ask: What keeps creating the fix?
+- Someone planning the next cycle may ask: Is the next cycle covered?
+
+These perspectives may complement one another. Evidence can help to assess each question. You are welcome to start with the question closest to your work.
+
 **Question transformation**
 
 The left column gives one common starting question for each focus, chosen to show contrast. It is not a description of how established methods actually begin. The right column directs attention toward contextual inquiry and diagnosis before intervention.
@@ -1736,14 +1744,6 @@ The left column gives one common starting question for each focus, chosen to sho
 | Next target | What should next period’s target be? | Will meeting it protect, renew or consume next cycle’s capacity? |
 
 Also available as slides: [KPIs look fine. Do EX and CX agree? (3 pages, PDF)](https://ovinabo.com/HEE_Rethink_Execution.pdf) · [In the KPI review, what do we ask? What does HEE add? (4 pages, PDF)](https://ovinabo.com/HEE_KPI_Review.pdf)
-
-In one KPI review, three people may start with different questions:
-
-- Someone reviewing past effort may ask: Was the capacity spent justified?
-- Someone dealing with recurring problems may ask: What keeps creating the fix?
-- Someone planning the next cycle may ask: Is the next cycle covered?
-
-These perspectives may complement one another. Evidence can help to assess each question. You are welcome to start with the question closest to your work.
 
 **The HEE diagnostic habit:** *What limits? What prevents? What stops?* These questions are prompts for inquiry, not assumed diagnoses. A condition may limit performance, prevent a specific action, or stop progress; evidence must establish which description fits the case.
 
